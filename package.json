@@ -1,0 +1,13 @@
+{
+  "name": "solana-launchops-skill",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Production readiness and launch operations skill for Solana builders.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node scripts/validate-skill.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
