@@ -6,7 +6,7 @@ Solana LaunchOps Skill
 
 ## Repository / PR Link
 
-Add the public GitHub repository or PR URL here after publishing.
+https://github.com/Samiaxx/Solana-AI-Kit
 
 ## What Problem Does It Solve?
 

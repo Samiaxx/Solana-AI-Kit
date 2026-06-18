@@ -46,8 +46,8 @@ Optional workflow surfaces:
 ### Recommended
 
 ```bash
-git clone REPO_URL
-cd solana-launchops-skill
+git clone https://github.com/Samiaxx/Solana-AI-Kit
+cd Solana-AI-Kit
 ./install-custom.sh
 ```
 
@@ -112,7 +112,7 @@ The validator checks required files, frontmatter, internal links, and installer 
 - [x] Working install path for skill plus optional surfaces
 - [x] MIT licensed
 - [x] Local validator
-- [ ] Public GitHub repo URL added after publishing
+- [x] Public GitHub repo URL added after publishing
 - [ ] Listing questionnaire submitted
 
 ## Repository Structure
